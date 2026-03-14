@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Digital Closet</title>
+
+<link rel="stylesheet" href="styles.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<header class="header">
+
+<div class="logo">
+<div class="icon">👕</div>
+
+<div>
+<h1>Digital Closet</h1>
+<p>Organize your wardrobe and create outfits</p>
+</div>
+</div>
+
+<div class="actions">
+<button class="random-btn" onclick="randomizeOutfit()">Randomize Outfit</button>
+<button class="add-btn" onclick="toggleForm()">+ Add Clothing Item</button>
+</div>
+
+</header>
+
+
+<div class="tabs">
+<button class="tab active">Current Outfit</button>
+<button class="tab">My Closet (<span id="count">0</span>)</button>
+</div>
+
+
+<button onclick="toggleForm()">Add Clothing</button>
+
+<!-- Upload form -->
+<div id="uploadCard" style="display:none; margin: 10px 0; padding: 10px; border: 1px solid #ccc; border-radius: 8px; width: 300px;">
+  <form id="clothingForm">
+    <label>
+      Category:
+      <input type="text" id="categoryInput" placeholder="shirt, pants, shoes" required>
+    </label>
+    <br><br>
+    <label>
+      Image URL:
+      <input type="text" id="imageInput" placeholder="https://example.com/image.jpg" required>
+    </label>
+    <br><br>
+    <button type="submit">Add Item</button>
+  </form>
+</div>
+
+<div id="closet"></div>
+<p>Total items: <span id="count">0</span></p>
+
+<button onclick="randomizeOutfit()">Random Outfit</button>
+
+
+<div class="closet" id="closet">
+
+<p class="empty">Your closet is empty. Add some clothing items to get started!</p>
+
+</div>
+
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
